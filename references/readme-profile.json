@@ -1,0 +1,84 @@
+{
+  "skill_description": "XXD Panel 057｜Geometric Memory Field: keeps only the core subject and relationship of a photo and rebuilds it as a quiet geometric collage — clear blocks, rectangular cells, thin line frames and layered grids, with small details turned into ordered colour squares, dots, slices and stepped edges (designed mosaic, not random pixels), plus a few axis lines, alignment lines and bounding boxes like an architectural diagram or art map. Flat, clean colour from a warm, lively artist's palette (cream yellow, apricot, peach, coral, old rose against sky blue, pale teal, mint, grey-green, with a little brick red or black) on a near-white ground with wide whitespace. A few thin, airy words. Outputs PNG top-bottom or left-right comparisons, design-only images, or phone/tablet/desktop/watch wallpapers, from one photo or a folder. Use when the user invokes xxd-panel-057 or asks for geometric mosaic collage, modular grid illustration or architectural-diagram art from a photo.",
+  "short_description": "几何记忆场：用几何块面和有秩序的马赛克，把照片重组为安静温暖的现代拼贴",
+  "zh-CN": {
+    "name": "几何记忆场",
+    "tagline": "用几何块面和有秩序的马赛克，把照片重组成一幅安静而温暖的现代拼贴。",
+    "look": "只留下照片里一个核心主体和真正重要的关系，压缩成清晰的几何块面、矩形单元、细线框架和层叠网格。大形体保持明确轮廓，小细节变成有秩序的色块、格点、切片和台阶状边缘，是经过设计的马赛克，不是随机像素化；再加几条轴线、对齐线和边界框，像建筑图解或艺术地图。颜色平涂干净，来自温暖明快的艺术家色盘：奶油黄、杏色、粉橘、珊瑚粉、旧玫瑰，与天空蓝、浅青绿、薄荷绿碰撞，偶尔一点砖红或黑色。背景是接近白色的浅色，大片留白，文字细瘦疏朗、只有一点点。",
+    "traits": ["几何构成", "智能马赛克", "建筑图解", "艺术地图", "近白留白", "暖冷色块"],
+    "good": [
+      "建筑和城市空间：一栋楼的立面、楼梯、广场、屋顶和窗户",
+      "有尺度关系的画面：人走过大墙、小船靠着码头、树站在楼前",
+      "想做成艺术海报、城市地图感插图或设计刊物封面的照片"
+    ],
+    "poor": [
+      "以柔软曲线和细腻质感为主的照片：花瓣特写、头发、丝绸",
+      "需要认出具体长相的人像，几何块面会把脸概括掉",
+      "想要随机像素风、贴纸拼贴、光滑 3D 或卡通插画的效果"
+    ]
+  },
+  "en": {
+    "name": "Geometric Memory Field",
+    "tagline": "Rebuilds your photo as a quiet, warm modern collage of geometric blocks and ordered mosaic.",
+    "look": "Only one core subject and the relationship that matters are kept, compressed into clear geometric blocks, rectangular cells, thin line frames and layered grids. Large forms keep a firm outline while small details become ordered colour squares, dots, slices and stepped edges, a designed mosaic rather than random pixels, with a few axis lines, alignment lines and bounding boxes like an architectural diagram or an art map. Colour is flat and clean, from a warm, lively artist's palette: cream yellow, apricot, peach, coral and old rose against sky blue, pale teal and mint, with the odd touch of brick red or black. The ground is near-white with wide whitespace, and the text is thin, airy and sparse.",
+    "traits": ["Geometric composition", "Designed mosaic", "Architectural diagram", "Art map", "Near-white space", "Warm–cool blocks"],
+    "good": [
+      "Architecture and city spaces: a building façade, stairs, a square, rooftops and windows",
+      "Pictures with a sense of scale: a person passing a huge wall, a small boat at a pier, a tree in front of a building",
+      "Photos for an art poster, a map-like city illustration or a design-magazine cover"
+    ],
+    "poor": [
+      "Photos built on soft curves and fine texture: petal close-ups, hair, silk",
+      "Portraits where a specific face must be recognised, since geometric blocks simplify the face away",
+      "Requests for random pixel art, sticker collage, glossy 3D or cartoon illustration"
+    ]
+  },
+  "ja": {
+    "name": "幾何学の記憶の場",
+    "tagline": "幾何学の色面と秩序あるモザイクで、写真を静かで温かな現代のコラージュに組み直します。",
+    "look": "写真から核となる主役一つと本当に大事な関係だけを残し、はっきりした幾何学の色面、長方形の単位、細い線の枠、重なったグリッドに凝縮します。大きな形は輪郭をしっかり保ち、小さな細部は秩序ある色の四角、点、切片、階段状の縁になります。ランダムなピクセル化ではなく設計されたモザイクで、軸線、揃え線、枠線が少し加わり、建築の図解やアートマップのように見えます。色はすっきりしたベタ塗りで、暖かく明るい画家のパレットから。クリームイエロー、杏色、ピーチ、珊瑚色、オールドローズが空色、淡い青緑、ミントとぶつかり、ときどきレンガ色や黒が入ります。地はほぼ白で余白は広く、文字は細く間をあけてほんの少しだけです。",
+    "traits": ["幾何学の構成", "設計されたモザイク", "建築の図解", "アートマップ", "ほぼ白の余白", "暖寒の色面"],
+    "good": [
+      "建築や都市の空間：建物の正面、階段、広場、屋根と窓",
+      "スケールの関係がある画面：大きな壁の前を歩く人、桟橋に寄せた小舟、建物の前の木",
+      "アートポスター、地図のような街のイラスト、デザイン誌の表紙にしたい写真"
+    ],
+    "poor": [
+      "柔らかな曲線や繊細な質感が中心の写真：花びらのアップ、髪、シルク",
+      "特定の顔を見分ける必要がある人物写真（幾何学の色面で顔は簡略化されます）",
+      "ランダムなピクセルアート、シールのコラージュ、つるっとした 3D、キャラクター風イラストを求める場合"
+    ]
+  },
+  "ko": {
+    "name": "기하학적 기억의 장",
+    "tagline": "기하 색면과 질서 있는 모자이크로 사진을 고요하고 따뜻한 현대 콜라주로 다시 짭니다.",
+    "look": "사진에서 핵심 주인공 하나와 정말 중요한 관계만 남겨 뚜렷한 기하 색면, 직사각형 단위, 가는 선 틀, 겹친 격자로 압축합니다. 큰 형태는 윤곽을 분명히 지키고 작은 세부는 질서 있는 색 사각형, 점, 조각, 계단 모양 가장자리가 됩니다. 무작위 픽셀화가 아니라 설계된 모자이크이며, 축선, 정렬선, 경계 상자가 조금 더해져 건축 도해나 아트 맵처럼 보입니다. 색은 깔끔한 평면 채색으로, 따뜻하고 경쾌한 화가의 팔레트에서 옵니다. 크림 옐로, 살구색, 피치, 산호색, 올드 로즈가 하늘색, 연한 청록, 민트와 부딪치고 가끔 벽돌색이나 검정이 들어갑니다. 바탕은 거의 흰색에 여백이 넓고, 글자는 가늘고 성기게 아주 조금만 놓입니다.",
+    "traits": ["기하 구성", "설계된 모자이크", "건축 도해", "아트 맵", "거의 흰 여백", "온냉 색면"],
+    "good": [
+      "건축과 도시 공간: 건물 정면, 계단, 광장, 지붕과 창문",
+      "크기 관계가 있는 장면: 큰 벽 앞을 지나는 사람, 부두에 댄 작은 배, 건물 앞 나무",
+      "아트 포스터, 지도 같은 도시 일러스트, 디자인 잡지 표지로 쓰고 싶은 사진"
+    ],
+    "poor": [
+      "부드러운 곡선과 섬세한 질감이 중심인 사진: 꽃잎 클로즈업, 머리카락, 비단",
+      "특정 얼굴을 알아봐야 하는 인물 사진(기하 색면이 얼굴을 단순화합니다)",
+      "무작위 픽셀 아트, 스티커 콜라주, 매끈한 3D, 캐릭터 일러스트를 원하는 경우"
+    ]
+  },
+  "ar": {
+    "name": "حقل الذاكرة الهندسي",
+    "tagline": "يعيد بناء صورتك كولاجاً حديثاً هادئاً دافئاً من كتل هندسية وفسيفساء منتظمة.",
+    "look": "لا يبقى إلا موضوع جوهري واحد والعلاقة المهمة، مختزلين في كتل هندسية واضحة ووحدات مستطيلة وأطر خطية رفيعة وشبكات متراكبة. تحتفظ الأشكال الكبيرة بحدود حازمة، بينما تتحول التفاصيل الصغيرة إلى مربعات لونية منتظمة ونقاط وشرائح وحواف متدرجة، فسيفساء مصممة لا بكسلات عشوائية، مع بضعة خطوط محاور ومحاذاة ومربعات حدود كأنها رسم معماري توضيحي أو خريطة فنية. الألوان مسطحة نظيفة من لوحة فنان دافئة حيوية: أصفر كريمي ومشمشي وخوخي ومرجاني ووردي عتيق في مواجهة أزرق سماوي وأخضر مزرق فاتح ونعناعي، مع لمسة أحياناً من الأحمر الطوبي أو الأسود. الأرضية قريبة من الأبيض مع فراغ واسع، والنص رفيع متباعد وقليل.",
+    "traits": ["تكوين هندسي", "فسيفساء مصممة", "رسم معماري توضيحي", "خريطة فنية", "فراغ شبه أبيض", "كتل دافئة وباردة"],
+    "good": [
+      "العمارة والفضاءات الحضرية: واجهة مبنى، درج، ساحة، أسطح ونوافذ",
+      "صور فيها إحساس بالمقياس: شخص يمر أمام جدار ضخم، قارب صغير عند رصيف، شجرة أمام مبنى",
+      "صور لملصق فني أو رسم مدينة يشبه الخريطة أو غلاف مجلة تصميم"
+    ],
+    "poor": [
+      "صور تقوم على المنحنيات الناعمة والملمس الدقيق: لقطات بتلات قريبة، شعر، حرير",
+      "صور شخصية يجب فيها تمييز وجه بعينه، لأن الكتل الهندسية تبسّط الوجه",
+      "طلب فن بكسل عشوائي أو كولاج ملصقات أو مجسمات لامعة ثلاثية الأبعاد أو رسوم كرتونية"
+    ]
+  }
+}
