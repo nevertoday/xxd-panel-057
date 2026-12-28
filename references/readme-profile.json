@@ -1,8 +1,25 @@
 {
   "skill_description": "XXD Panel 057｜Geometric Memory Field: keeps only the core subject and relationship of a photo and rebuilds it as a quiet geometric collage — clear blocks, rectangular cells, thin line frames and layered grids, with small details turned into ordered colour squares, dots, slices and stepped edges (designed mosaic, not random pixels), plus a few axis lines, alignment lines and bounding boxes like an architectural diagram or art map. Flat, clean colour from a warm, lively artist's palette (cream yellow, apricot, peach, coral, old rose against sky blue, pale teal, mint, grey-green, with a little brick red or black) on a near-white ground with wide whitespace. A few thin, airy words. Outputs PNG top-bottom or left-right comparisons, design-only images, or phone/tablet/desktop/watch wallpapers, from one photo or a folder. Use when the user invokes xxd-panel-057 or asks for geometric mosaic collage, modular grid illustration or architectural-diagram art from a photo.",
-  "short_description": "几何记忆场：用几何块面和有秩序的马赛克，把照片重组为安静温暖的现代拼贴",
+  "short_description": "阶梯彩方块·轴线网格排布·街区规划图：用几何块面和有秩序的马赛克，把照片重组为安静温暖的现代拼贴",
   "zh-CN": {
-    "name": "几何记忆场",
+    "name": "阶梯彩方块·轴线网格排布·街区规划图",
+    "old_name": "几何记忆场",
+    "open": "咔哒咔哒的，画面被拆成了冷暖小方片，顺着细线码平。大轮廓没丢，大片颜色切成了齐整的色格，倒没把细节全打碎。",
+    "points": [
+      {
+        "title": "细线把大黑衣切松了",
+        "text": "穿黑大衣的女人正往后仰着头，腿上搁着本白册子。这身黑衣原本分量最重，画里用几道浅色细线把它横竖切开，浓黑分成了方格色块，整身衣服也就松了下来。",
+        "sample": "sample-05.png"
+      },
+      {
+        "title": "方格水杯卡在圆桌边",
+        "text": "俯拍抹茶拿铁那张，两杯清水和深绿圆桌搭上了。原图里的玻璃水杯变成了两块蓝白方格，一左一右嵌在圆桌边。方格跨在圆弧和白底之间，把孤立的圆桌接进了外面的横竖格子。",
+        "sample": "sample-09.png"
+      }
+    ],
+    "trick": "先保住主要物体的干净轮廓，可别把整张图都打碎了。接着按结构把里面拆成冷暖方块，边缘留出台阶一样的锯齿。最后拉几道横竖细线穿过色块，格子就齐整了。",
+    "trick_prompt": "浅色大留白平面构图，主体留出清晰轮廓，内部按结构拆成冷暖平涂方块与台阶边缘，穿插细瘦的横竖对齐线和零星方格。",
+    "when": "旁边带几样小物件的照片都可以拿来试：桌上的饮品、大色块人像，或者带窗框的风景照。",
     "tagline": "用几何块面和有秩序的马赛克，把照片重组成一幅安静而温暖的现代拼贴。",
     "look": "只留下照片里一个核心主体和真正重要的关系，压缩成清晰的几何块面、矩形单元、细线框架和层叠网格。大形体保持明确轮廓，小细节变成有秩序的色块、格点、切片和台阶状边缘，是经过设计的马赛克，不是随机像素化；再加几条轴线、对齐线和边界框，像建筑图解或艺术地图。颜色平涂干净，来自温暖明快的艺术家色盘：奶油黄、杏色、粉橘、珊瑚粉、旧玫瑰，与天空蓝、浅青绿、薄荷绿碰撞，偶尔一点砖红或黑色。背景是接近白色的浅色，大片留白，文字细瘦疏朗、只有一点点。",
     "traits": ["几何构成", "智能马赛克", "建筑图解", "艺术地图", "近白留白", "暖冷色块"],
