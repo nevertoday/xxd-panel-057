@@ -1,5 +1,5 @@
 {
-  "skill_description": "XXD Panel 057｜Geometric Memory Field: keeps only the core subject and relationship of a photo and rebuilds it as a quiet geometric collage — clear blocks, rectangular cells, thin line frames and layered grids, with small details turned into ordered colour squares, dots, slices and stepped edges (designed mosaic, not random pixels), plus a few axis lines, alignment lines and bounding boxes like an architectural diagram or art map. Flat, clean colour from a warm, lively artist's palette (cream yellow, apricot, peach, coral, old rose against sky blue, pale teal, mint, grey-green, with a little brick red or black) on a near-white ground with wide whitespace. A few thin, airy words. Outputs PNG top-bottom or left-right comparisons, design-only images, or phone/tablet/desktop/watch wallpapers, from one photo or a folder. Use when the user invokes xxd-panel-057 or asks for geometric mosaic collage, modular grid illustration or architectural-diagram art from a photo.",
+  "skill_description": "XXD Panel 057｜Stepped Colour Blocks: keeps only the core subject and relationship of a photo and rebuilds it as a quiet geometric collage — clear blocks, rectangular cells, thin line frames and layered grids, with small details turned into ordered colour squares, dots, slices and stepped edges (designed mosaic, not random pixels), plus a few axis lines, alignment lines and bounding boxes like an architectural diagram or art map. Flat, clean colour from a warm, lively artist's palette (cream yellow, apricot, peach, coral, old rose against sky blue, pale teal, mint, grey-green, with a little brick red or black) on a near-white ground with wide whitespace. A few thin, airy words. Outputs PNG top-bottom or left-right comparisons, design-only images, or phone/tablet/desktop/watch wallpapers, from one photo or a folder. Use when the user invokes xxd-panel-057 or asks for geometric mosaic collage, modular grid illustration or architectural-diagram art from a photo.",
   "short_description": "阶梯彩方块·轴线网格排布·街区规划图：用几何块面和有秩序的马赛克，把照片重组为安静温暖的现代拼贴",
   "zh-CN": {
     "name": "阶梯彩方块·轴线网格排布·街区规划图",
@@ -35,7 +35,24 @@
     ]
   },
   "en": {
-    "name": "Geometric Memory Field",
+    "name": "Stepped Colour Blocks · Axial Grid Layout · City Block Plan",
+    "old_name": "Geometric Memory Field",
+    "open": "With a neat little click, the picture splits into small warm and cool squares lined up flat along fine lines. Big outlines stay intact, and large patches of colour are cut into tidy colour blocks without breaking every detail apart.",
+    "points": [
+      {
+        "title": "Fine lines break up the black coat",
+        "text": "In the shot of the person in the black coat, they tilt their head back with a white booklet resting on their lap. That black coat carries the most visual weight in the photo. In the drawing, a few fine pale lines cut vertically and horizontally through it, dividing the dense black into a grid of colour blocks and making the whole coat feel lighter.",
+        "sample": "sample-05.png"
+      },
+      {
+        "title": "Square glasses slot into the table edge",
+        "text": "In the overhead matcha latte example, two glasses of water end up paired with a dark green round table. The water glasses from the photo turn into two blue-and-white grid squares, set into the left and right edges of the circle. Each square straddles the curved edge between the table and the white background, tying the isolated round table into the outer grid of vertical and horizontal lines.",
+        "sample": "sample-09.png"
+      }
+    ],
+    "trick": "Keep clean outlines around the main objects first, and don't break the whole picture apart. Next, follow their structure to split the insides into warm and cool squares, leaving stepped edges along the sides. Finish by running a few fine vertical and horizontal lines across the colour blocks so the grid lines up neatly.",
+    "trick_prompt": "Flat composition on a pale background with large areas of negative space, subject keeping clear outlines, interior split along its structure into flat warm and cool colour blocks with stepped edges, crossed by slender vertical and horizontal alignment lines and scattered small squares.",
+    "when": "Any photo with a few small objects beside the main subject works well: drinks on a table, portraits with big colour blocks, or landscapes with a window frame.",
     "tagline": "Rebuilds your photo as a quiet, warm modern collage of geometric blocks and ordered mosaic.",
     "look": "Only one core subject and the relationship that matters are kept, compressed into clear geometric blocks, rectangular cells, thin line frames and layered grids. Large forms keep a firm outline while small details become ordered colour squares, dots, slices and stepped edges, a designed mosaic rather than random pixels, with a few axis lines, alignment lines and bounding boxes like an architectural diagram or an art map. Colour is flat and clean, from a warm, lively artist's palette: cream yellow, apricot, peach, coral and old rose against sky blue, pale teal and mint, with the odd touch of brick red or black. The ground is near-white with wide whitespace, and the text is thin, airy and sparse.",
     "traits": ["Geometric composition", "Designed mosaic", "Architectural diagram", "Art map", "Near-white space", "Warm–cool blocks"],
@@ -51,10 +68,27 @@
     ]
   },
   "ja": {
-    "name": "幾何学の記憶の場",
-    "tagline": "幾何学の色面と秩序あるモザイクで、写真を静かで温かな現代のコラージュに組み直します。",
+    "name": "階段状の色マス・軸線グリッド配置・街区計画図",
+    "old_name": "幾何学の記憶の場",
+    "open": "カチッと小気味よく、画面が寒色と暖色の色マスに分けられ、細い線に沿ってきれいに並びます。大きな輪郭は残したまま広い色面が整ったグリッドのマスに切られていて、細部までバラバラにはなっていません。",
+    "points": [
+      {
+        "title": "細線でほぐした黒コート",
+        "text": "黒いコートを着た人が頭を後ろにそらし、ひざの上に白い冊子を1冊のせています。もともとはこの黒い服がいちばん重たく見えていましたが、絵では何本かの淡い細線で縦横に区切られています。濃い黒が整った色マスに分かれることで、重たい塊がすっとほどけました。",
+        "sample": "sample-05.png"
+      },
+      {
+        "title": "丸テーブルの縁にはまる格子グラス",
+        "text": "真俯瞰の抹茶ラテの1枚では、2杯の水が深い緑の丸テーブルとしっくりなじんでいます。元の写真にあったガラスのコップが青と白の格子マス2つに変わり、丸テーブルの縁の左右に1つずつはまり込んでいます。マスが丸い弧と白い背景にまたがるので、孤立していた丸テーブルが外側の縦横のグリッドにすっとつながります。",
+        "sample": "sample-09.png"
+      }
+    ],
+    "trick": "まずは主役になるもののきれいな輪郭を残し、画面全体をバラバラに崩さないのがコツです。次に構造に合わせて内側を寒色と暖色の色マスに分け、縁には階段状のぎざぎざを残します。最後に縦横の細い線を何本か色面の上に通すと、グリッドが気持ちよく整います。",
+    "trick_prompt": "淡い背景に広い余白をとった平面構成。主体の輪郭はくっきり残し、内側は構造に合わせて寒色と暖色の平塗りの色マスと階段状の縁に分解する。細い縦横の基準線と点在する小さな色マスをグリッド状に織り交ぜる。",
+    "when": "脇に小物がいくつか写っている写真なら、どれも試しやすいです。テーブルの上の飲み物、大きな色面のある人物写真、窓枠が入った風景写真などに向いています。",
+    "tagline": "幾何学的な色面と整ったモザイクで、写真を静かで温かな現代コラージュに組み直します。",
     "look": "写真から核となる主役一つと本当に大事な関係だけを残し、はっきりした幾何学の色面、長方形の単位、細い線の枠、重なったグリッドに凝縮します。大きな形は輪郭をしっかり保ち、小さな細部は秩序ある色の四角、点、切片、階段状の縁になります。ランダムなピクセル化ではなく設計されたモザイクで、軸線、揃え線、枠線が少し加わり、建築の図解やアートマップのように見えます。色はすっきりしたベタ塗りで、暖かく明るい画家のパレットから。クリームイエロー、杏色、ピーチ、珊瑚色、オールドローズが空色、淡い青緑、ミントとぶつかり、ときどきレンガ色や黒が入ります。地はほぼ白で余白は広く、文字は細く間をあけてほんの少しだけです。",
-    "traits": ["幾何学の構成", "設計されたモザイク", "建築の図解", "アートマップ", "ほぼ白の余白", "暖寒の色面"],
+    "traits": ["幾何学構成", "構造に合わせたモザイク", "建築ダイアグラム", "地図風アート", "白に近い余白", "寒色と暖色の色マス"],
     "good": [
       "建築や都市の空間：建物の正面、階段、広場、屋根と窓",
       "スケールの関係がある画面：大きな壁の前を歩く人、桟橋に寄せた小舟、建物の前の木",
@@ -67,10 +101,27 @@
     ]
   },
   "ko": {
-    "name": "기하학적 기억의 장",
-    "tagline": "기하 색면과 질서 있는 모자이크로 사진을 고요하고 따뜻한 현대 콜라주로 다시 짭니다.",
+    "name": "계단식 색면 · 축선 그리드 배열 · 구역 계획도",
+    "old_name": "기하학적 기억의 장",
+    "open": "딸깍딸깍, 그림이 따뜻한 색과 차가운 색의 작은 네모 색면으로 나뉘고, 가는 선을 따라 나란히 깔려요. 큰 윤곽은 그대로 둔 채 넓은 색 덩어리만 반듯한 격자 색면으로 나눠서, 디테일까지 다 쪼개 놓진 않았어요.",
+    "points": [
+      {
+        "title": "가는 선으로 풀어낸 검은 옷의 무게",
+        "text": "검은 코트를 입은 사람이 고개를 뒤로 젖히고 무릎 위에 흰 책자를 올려 둔 그림이에요. 이 검은 코트가 원래는 무게감이 가장 큰데, 그림에서는 옅은 색 가는 선 몇 줄을 가로세로로 그어 갈라 놓았어요. 짙은 검정이 네모 격자 색면으로 나뉘면서 옷의 묵직한 느낌도 한결 풀렸어요.",
+        "sample": "sample-05.png"
+      },
+      {
+        "title": "둥근 테이블 가장자리에 끼인 격자 물컵",
+        "text": "말차 라테를 위에서 내려다본 그림이에요. 여기서는 물컵 두 개가 짙은 초록색 둥근 테이블과 짝을 이뤘어요. 사진 속 유리 물컵이 파란색과 흰색 네모 격자 두 개로 바뀌어, 테이블 가장자리 왼쪽과 오른쪽에 하나씩 끼워져 있어요. 이 격자들이 테이블의 둥근 테두리와 흰 바탕 사이에 걸쳐 있어서, 동떨어진 둥근 테이블을 바깥의 가로세로 격자와 이어 줘요.",
+        "sample": "sample-09.png"
+      }
+    ],
+    "trick": "먼저 주 피사체의 깔끔한 윤곽은 그대로 살려 두고, 그림 전체를 다 쪼개지는 마세요. 그다음 구조에 맞춰 안쪽을 따뜻한 색과 차가운 색의 네모 색면으로 나누고, 가장자리는 계단식 톱니 모양으로 남겨 둬요. 마지막으로 색면 위로 가로세로 가는 선 몇 줄을 그어 주면, 격자가 단정하게 정돈돼요.",
+    "trick_prompt": "옅은 색 배경과 넓은 여백의 평면 구도, 주 피사체는 명확한 윤곽 유지, 내부는 구조에 따라 따뜻한 색과 차가운 색의 평면 채색 네모 색면과 계단식 가장자리로 분할, 가느다란 가로세로 정렬선과 드문드문 놓인 작은 네모 칸 교차 배치.",
+    "when": "주변에 작은 소품 몇 가지가 놓인 사진이면 다 써 보기 좋아요. 테이블 위 음료, 넓은 색면이 있는 인물 사진, 창틀이 보이는 풍경 사진 같은 것들이요.",
+    "tagline": "기하학적 색면과 질서 있는 모자이크로 사진을 고요하고 따뜻한 현대 콜라주로 재구성합니다.",
     "look": "사진에서 핵심 주인공 하나와 정말 중요한 관계만 남겨 뚜렷한 기하 색면, 직사각형 단위, 가는 선 틀, 겹친 격자로 압축합니다. 큰 형태는 윤곽을 분명히 지키고 작은 세부는 질서 있는 색 사각형, 점, 조각, 계단 모양 가장자리가 됩니다. 무작위 픽셀화가 아니라 설계된 모자이크이며, 축선, 정렬선, 경계 상자가 조금 더해져 건축 도해나 아트 맵처럼 보입니다. 색은 깔끔한 평면 채색으로, 따뜻하고 경쾌한 화가의 팔레트에서 옵니다. 크림 옐로, 살구색, 피치, 산호색, 올드 로즈가 하늘색, 연한 청록, 민트와 부딪치고 가끔 벽돌색이나 검정이 들어갑니다. 바탕은 거의 흰색에 여백이 넓고, 글자는 가늘고 성기게 아주 조금만 놓입니다.",
-    "traits": ["기하 구성", "설계된 모자이크", "건축 도해", "아트 맵", "거의 흰 여백", "온냉 색면"],
+    "traits": ["기하학적 구성", "구조 맞춤 모자이크", "건축 다이어그램", "아트 맵", "오프화이트 여백", "따뜻하고 차가운 색면"],
     "good": [
       "건축과 도시 공간: 건물 정면, 계단, 광장, 지붕과 창문",
       "크기 관계가 있는 장면: 큰 벽 앞을 지나는 사람, 부두에 댄 작은 배, 건물 앞 나무",
@@ -83,10 +134,27 @@
     ]
   },
   "ar": {
-    "name": "حقل الذاكرة الهندسي",
-    "tagline": "يعيد بناء صورتك كولاجاً حديثاً هادئاً دافئاً من كتل هندسية وفسيفساء منتظمة.",
+    "name": "مربعات ملونة متدرجة الحواف · شبكة محاور · مخطط أحياء المدينة",
+    "old_name": "حقل الذاكرة الهندسي",
+    "open": "بنقرات خفيفة متتابعة، تتفكك الصورة إلى مربعات صغيرة دافئة وباردة تصطف باستواء بمحاذاة خطوط رفيعة. الخطوط الخارجية الكبرى لا تضيع، والمساحات اللونية الواسعة تنقسم إلى خانات منتظمة من دون أن تتفتت التفاصيل كلها.",
+    "points": [
+      {
+        "title": "خطوط رفيعة تخفف المعطف الأسود",
+        "text": "في الصورة الأولى، شخص يرتدي معطفاً أسود ويميل برأسه إلى الخلف، وعلى ركبتيه كتيّب أبيض. كان هذا المعطف أثقل عنصر في الصورة الأصلية. لكن الرسم يقطّعه ببضعة خطوط فاتحة رفيعة أفقياً وعمودياً، فينقسم السواد الكثيف إلى خانات لونية، وتبدو الملابس كلها أخفّ.",
+        "sample": "sample-05.png"
+      },
+      {
+        "title": "مربعا الماء على حافة الطاولة",
+        "text": "في لقطة الماتشا لاتيه المصوّرة من الأعلى، يجتمع كوبا ماء شفاف مع الطاولة المستديرة الخضراء الداكنة. تحوّل الكوبان الزجاجيان من الصورة الأصلية إلى مربعين مقسّمين إلى خانات صغيرة بالأزرق والأبيض، استقرّا على حافة الطاولة، أحدهما على اليسار والآخر على اليمين. يمتد المربعان عبر قوس الطاولة إلى الخلفية البيضاء، فيربطان الطاولة المستديرة المعزولة بالشبكة الأفقية والعمودية المحيطة بها.",
+        "sample": "sample-09.png"
+      }
+    ],
+    "trick": "احتفظ أولاً بالخطوط الخارجية النظيفة للعناصر الرئيسية، ولا تفتّت الصورة كلها. بعدها قسّم ما داخل هذه العناصر بحسب البنية إلى مربعات دافئة وباردة، واترك حوافها متدرجة كالسلّم. في النهاية، مرّر بضعة خطوط رفيعة أفقية وعمودية عبر الكتل اللونية، فتنتظم خانات الشبكة.",
+    "trick_prompt": "تكوين مسطح على خلفية فاتحة بمساحات فارغة واسعة، يحتفظ العنصر الرئيسي بخطوط خارجية واضحة، ويُقسّم داخله بحسب البنية إلى مربعات ملونة مسطحة دافئة وباردة ذات حواف متدرجة، تتقاطع معها خطوط محاذاة رفيعة أفقية وعمودية، وتتناثر في الفراغ حولها بضعة مربعات صغيرة.",
+    "when": "جرّب هذا الأسلوب مع أي صورة تضم بضعة أغراض صغيرة حول الموضوع، مثل مشروبات على طاولة، أو صورة لشخص بكتل لونية كبيرة، أو منظر طبيعي يظهر فيه إطار نافذة.",
+    "tagline": "يعيد تركيب صورتك في كولاج حديث هادئ ودافئ من كتل هندسية وفسيفساء منتظمة.",
     "look": "لا يبقى إلا موضوع جوهري واحد والعلاقة المهمة، مختزلين في كتل هندسية واضحة ووحدات مستطيلة وأطر خطية رفيعة وشبكات متراكبة. تحتفظ الأشكال الكبيرة بحدود حازمة، بينما تتحول التفاصيل الصغيرة إلى مربعات لونية منتظمة ونقاط وشرائح وحواف متدرجة، فسيفساء مصممة لا بكسلات عشوائية، مع بضعة خطوط محاور ومحاذاة ومربعات حدود كأنها رسم معماري توضيحي أو خريطة فنية. الألوان مسطحة نظيفة من لوحة فنان دافئة حيوية: أصفر كريمي ومشمشي وخوخي ومرجاني ووردي عتيق في مواجهة أزرق سماوي وأخضر مزرق فاتح ونعناعي، مع لمسة أحياناً من الأحمر الطوبي أو الأسود. الأرضية قريبة من الأبيض مع فراغ واسع، والنص رفيع متباعد وقليل.",
-    "traits": ["تكوين هندسي", "فسيفساء مصممة", "رسم معماري توضيحي", "خريطة فنية", "فراغ شبه أبيض", "كتل دافئة وباردة"],
+    "traits": ["تكوين هندسي", "فسيفساء تتبع البنية", "مخطط معماري", "خريطة فنية", "مساحة فارغة شبه بيضاء", "كتل لونية دافئة وباردة"],
     "good": [
       "العمارة والفضاءات الحضرية: واجهة مبنى، درج، ساحة، أسطح ونوافذ",
       "صور فيها إحساس بالمقياس: شخص يمر أمام جدار ضخم، قارب صغير عند رصيف، شجرة أمام مبنى",

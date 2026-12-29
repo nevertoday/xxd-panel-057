@@ -1,7 +1,7 @@
 interface:
   display_name: "/xxd-panel-057"
   short_description: "阶梯彩方块·轴线网格排布·街区规划图：用几何块面和有秩序的马赛克，把照片重组为安静温暖的现代拼贴"
-  default_prompt: "Use $xxd-panel-057 to turn my photo into Geometric Memory Field artwork."
+  default_prompt: "Use $xxd-panel-057 to turn my photo into Stepped Colour Blocks artwork."
 
 policy:
   allow_implicit_invocation: true

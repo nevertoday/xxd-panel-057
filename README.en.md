@@ -1,6 +1,6 @@
 <div align="center">
 
-# XXD Panel 057｜Geometric Memory Field
+# XXD Panel 057｜Stepped Colour Blocks · Axial Grid Layout · City Block Plan
 
 **Rebuilds your photo as a quiet, warm modern collage of geometric blocks and ordered mosaic.**
 
@@ -19,10 +19,31 @@
 
 ## What it is
 
+With a neat little click, the picture splits into small warm and cool squares lined up flat along fine lines. Big outlines stay intact, and large patches of colour are cut into tidy colour blocks without breaking every detail apart.
+
+**What to look for**
+
+<table>
+  <tr>
+    <td valign="top" width="50%"><img src="./assets/examples/sample-05.png" alt="Fine lines break up the black coat"><br><strong>Fine lines break up the black coat</strong><br>In the shot of the person in the black coat, they tilt their head back with a white booklet resting on their lap. That black coat carries the most visual weight in the photo. In the drawing, a few fine pale lines cut vertically and horizontally through it, dividing the dense black into a grid of colour blocks and making the whole coat feel lighter.</td>
+    <td valign="top" width="50%"><img src="./assets/examples/sample-09.png" alt="Square glasses slot into the table edge"><br><strong>Square glasses slot into the table edge</strong><br>In the overhead matcha latte example, two glasses of water end up paired with a dark green round table. The water glasses from the photo turn into two blue-and-white grid squares, set into the left and right edges of the circle. Each square straddles the curved edge between the table and the white background, tying the isolated round table into the outer grid of vertical and horizontal lines.</td>
+  </tr>
+</table>
+
+**Steal this trick:** Keep clean outlines around the main objects first, and don't break the whole picture apart. Next, follow their structure to split the insides into warm and cool squares, leaving stepped edges along the sides. Finish by running a few fine vertical and horizontal lines across the colour blocks so the grid lines up neatly.
+
+Copy this line:
+
+> Flat composition on a pale background with large areas of negative space, subject keeping clear outlines, interior split along its structure into flat warm and cool colour blocks with stepped edges, crossed by slender vertical and horizontal alignment lines and scattered small squares.
+
+**When to use it:** Any photo with a few small objects beside the main subject works well: drinks on a table, portraits with big colour blocks, or landscapes with a window frame.
+
+**Formerly:** Geometric Memory Field<br>**Keywords:** Geometric composition · Designed mosaic · Architectural diagram · Art map · Near-white space · Warm–cool blocks
+
+### Good to know
+
 A Skill for AI agents such as Claude Code and Codex. Give it a photo and it paints a finished PNG following the original Panel 057 prompt.
 
-- **What it looks like:** Only one core subject and the relationship that matters are kept, compressed into clear geometric blocks, rectangular cells, thin line frames and layered grids. Large forms keep a firm outline while small details become ordered colour squares, dots, slices and stepped edges, a designed mosaic rather than random pixels, with a few axis lines, alignment lines and bounding boxes like an architectural diagram or an art map. Colour is flat and clean, from a warm, lively artist's palette: cream yellow, apricot, peach, coral and old rose against sky blue, pale teal and mint, with the odd touch of brick red or black. The ground is near-white with wide whitespace, and the text is thin, airy and sparse.
-- **Keywords:** Geometric composition · Designed mosaic · Architectural diagram · Art map · Near-white space · Warm–cool blocks
 - **What you can make:** A top–bottom comparison (photo above, design below), a left–right comparison, the design alone, or a wallpaper set for phone, tablet, desktop and watch. Pick several at once, at any ratio or exact pixel size.
 - **What it is not:** Not a filter and not a template: every image is redrawn from your photo, and each photo is its own job.
 
